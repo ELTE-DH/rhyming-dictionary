@@ -83,7 +83,13 @@ The rhyming dictionary were generated automatically on the basis of [_ELTE Poetr
 
 __rhyming\_word\_1 – rhyming\_word\_2__ (lemma1, part\_of\_speech\_1 – lemma2, part\_of_speech\_2), Author: _The first 4 words of the poem title_ serial number of the stanza (distance of the two rhyming words, number of lines rhyming with the rhyming pair between the two words of the rhyming pair)
 
-## Licence:
+## Citing and Licence:
+
+If you use the Rhyming Dictionary of Hungarian Canonical poetry, please cite one of the following articles:
+
+Horváth Péter 2023. Egy automatikusan generált rímszótár fejlesztése és a magyar kanonikus költészet rímszavainak néhány jellemzője In: Tick József – Kokas Károly – Holl, András (szerk.): Új technológiákkal, új tartalmakkal a jövő digitális transzformációja felé. 32. Networkshop: országos konferencia. Budapest: Hungarnet. 77–84. https://doi.org/10.31915/NWS.2023
+
+Horváth, Péter 2026. Detecting Rhyme and Meter in Hungarian Poetry: From Algorithms to Web Tools and Research. Journal of Computational Literary Studies 5: 1-20. https://doi.org/10.48694/jcls.4315
 
 The content of the rhyming dictionary is licensed under the [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.
 
