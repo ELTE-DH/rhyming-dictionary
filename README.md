@@ -93,6 +93,8 @@ Horváth, Péter 2026. Detecting Rhyme and Meter in Hungarian Poetry: From Algor
 
 The content of the rhyming dictionary is licensed under the [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.
 
+Zenodo: https://doi.org/10.5281/zenodo.15485000
+
 ## Creator:
 
 [Péter Horváth](https://github.com/horvathpeti99)
